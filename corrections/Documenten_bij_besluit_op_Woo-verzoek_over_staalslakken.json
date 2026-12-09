@@ -1,0 +1,82 @@
+{
+  "pdf_name": "Documenten_bij_besluit_op_Woo-verzoek_over_staalslakken",
+  "pdf_sha256": "73aa4acbcf39f36d73e20fa1c76cf804638a2d0198694fca7c04e5efd48e1b27",
+  "source": "https://open.overheid.nl/documenten/25e26693-a306-4fca-a2d2-a499b0eb02ce/file",
+  "corrections": [
+    {
+      "find": "\nae [REDACTED] [[REDACTED 5.1.2e]@tatasteeleurope.com];",
+      "replace": "\n[REDACTED 5.1.2e] [[REDACTED 5.1.2e]@tatasteeleurope.com];",
+      "note": "doc 0015 p51: tiny 5.1.2e box half-read as \"ae [REDACTED]\""
+    },
+    {
+      "find": "Dit bericht kan informatie bevatten die voor u is bestemd. Indien u niet de geadresseerde bent of dit bericht abusievelijk aan u is toegezonden, wordt u verzocht dat aan d\nafzender te melden en het bericht te srwijderen. De Staat aanvaardt geen aansprakelijkheid voor schade, van welke aard ook, die verband houdt met risico's verbonden aan\n\nverzenden van berichten.\nThis m sar may contain information hat is not intended for you. If you are not the addressee or if this message was sent to you by mistake, you are requested to inform the\nsender and delete the message The tate accepts no liability for damage of any kind resulting from the risks inherent in the electronic transmission of messages",
+      "replace": "Dit bericht kan informatie bevatten die niet voor u is bestemd. Indien u niet de geadresseerde bent of dit bericht abusievelijk aan u is toegezonden, wordt u verzocht dat aan de\nafzender te melden en het bericht te verwijderen. De Staat aanvaardt geen aansprakelijkheid voor schade, van welke aard ook, die verband houdt met risico's verbonden aan het\nelektronisch verzenden van berichten.\nThis message may contain information that is not intended for you. If you are not the addressee or if this message was sent to you by mistake, you are requested to inform the\nsender and delete the message. The State accepts no liability for damage of any kind resulting from the risks inherent in the electronic transmission of messages.",
+      "note": "doc 0029 p104: faint grey disclaimer, restored from the page image"
+    },
+    {
+      "find": "NO001-1273876JJS-VO1-sla-NL pdf",
+      "replace": "N001-1273876JJS-V01-sla-NL.pdf",
+      "note": "doc 0038 p119: attachment name (O/0, I/1)"
+    },
+    {
+      "find": "\n1001-1273876JJS-V02.pdf",
+      "replace": "\nI001-1273876JJS-V02.pdf",
+      "note": "doc 0038 p119: attachment name (I/1)"
+    },
+    {
+      "find": "• NOO1-1273876)JS-VO1-sla-NL,",
+      "replace": "• N001-1273876JJS-V01-sla-NL,",
+      "note": "doc 0038 p119: attachment name in bullet"
+    },
+    {
+      "find": "• Gesprek Pelt Hooykaas 18-2-2023 — versie 2,",
+      "replace": "• Gesprek Pelt Hooykaas 18-2-2023 – versie 2,",
+      "note": "doc 0038 p119: dash"
+    },
+    {
+      "find": "• 1001-1273876JJS-VO2,",
+      "replace": "• I001-1273876JJS-V02,",
+      "note": "doc 0038 p119: attachment name in bullet"
+    },
+    {
+      "find": "\nAMER\n",
+      "replace": "\nDISCLAIMER\n",
+      "note": "doc 0045 p175: DISCLAIMER heading cut by page break"
+    },
+    {
+      "find": "Van: Maat, Loes de: [REDACTED 5.1.2e]@Modnzkg.nl>",
+      "replace": "Van: Maat, Loes de <[REDACTED 5.1.2e]@odnzkg.nl>",
+      "note": "doc 0050 p208: sender address partly under redaction box"
+    },
+    {
+      "find": "Telefoon +31 € [REDACTED 5.1.2e]",
+      "replace": "Telefoon +31 6[REDACTED 5.1.2e]",
+      "note": "doc 0050 p209: phone number"
+    },
+    {
+      "find": "E-mail: [REDACTED 5.1.2e] sdnzkg.nl",
+      "replace": "E-mail: [REDACTED 5.1.2e]@odnzkg.nl",
+      "note": "doc 0050 p209: e-mail address"
+    },
+    {
+      "find": "Telefoon secretarie=*\" [REDACTED] + ?' [REDACTED 5.1.2e]",
+      "replace": "Telefoon secretariaat: +31 [REDACTED 5.1.2e]",
+      "note": "doc 0050 p209: secretariat phone"
+    },
+    {
+      "find": "E-mail secretariaat [REDACTED 5.1.2i] odnzkg.nl",
+      "replace": "E-mail secretariaat: [REDACTED 5.1.2i]@odnzkg.nl",
+      "note": "doc 0050 p209: secretariat e-mail"
+    },
+    {
+      "find": "Epbenout 31, 1507 EA Zaandam",
+      "replace": "Ebbehout 31, 1507 EA Zaandam",
+      "note": "doc 0050 p209: street name"
+    },
+    {
+      "find": "\nti Denk aan het milieu",
+      "replace": "\nDenk aan het milieu",
+      "note": "doc 0050 p209: icon read as \"ti\""
+    }
+  ]
+}
